@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <ellipse cx="10" cy="17" rx="8" ry="4.5" fill="#ffffff" stroke="#0f172a" stroke-width="0.9"/>
+  <circle cx="16" cy="14" r="3.6" fill="#ffffff" stroke="#0f172a" stroke-width="0.9"/>
+  <path fill="#ffffff" stroke="#0f172a" stroke-width="0.9" d="M13.5,11 L14.5,7.5 L16,10.5 M17,10.5 L18.5,7.5 L18.8,11"/>
+  <polygon fill="#ffffff" stroke="#0f172a" stroke-width="0.8" points="5,20.5 18,20.5 19,22 4,22"/>
+  <text x="2" y="9" font-size="6.5" font-weight="bold" fill="#ffffff" stroke="#0f172a" stroke-width="0.5">zZ</text>
+</svg>
